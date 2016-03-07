@@ -7,4 +7,3 @@
 Green: Completed  
 Yellow: In Progress  
 Red: Rough  
-Next Iteration is on this diagram too.
